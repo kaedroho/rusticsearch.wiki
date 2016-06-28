@@ -17,7 +17,7 @@ Write something that passes all the search tests for Wagtail CMS, as quickly as 
 
 ## Phase 2 (ETA early july 2016)
 
-_the "tidy things up" phase_
+_the "tidy it up" phase_
 
 Tidying up the code written in phase 1. Adding tests. Starting some of the groundwork for phase 3
 
