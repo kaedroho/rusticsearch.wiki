@@ -1,4 +1,4 @@
-## Phase 1 (completed!)
+### Phase 1 (completed!)
 
 _the "just get it working" phase_
 
@@ -15,7 +15,7 @@ Write something that passes all the search tests for Wagtail CMS, as quickly as 
 - Put mapping API (DONE)
 - Bulk insert API (DONE)
 
-## Phase 2 (ETA early july 2016)
+### Phase 2 (ETA early july 2016)
 
 _the "tidy it up" phase_
 
@@ -28,7 +28,7 @@ Tidying up the code written in phase 1. Adding tests. Starting some of the groun
 - Rationalise query types
 - Multiple backend support
 
-## Phase 3 (ETA Autumn 2016)
+### Phase 3 (ETA Autumn 2016)
 
 _the "make it work properly" phase_
 
