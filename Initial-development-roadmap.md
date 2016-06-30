@@ -34,6 +34,8 @@ _the "make it work properly" phase_
 
 - Search on inverted index
 - Configurable analyzers
+- Date fields
+- Nested fields
 - Snowball integration
 - Advanced scoring functions
 - Persistence
