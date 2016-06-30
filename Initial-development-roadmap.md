@@ -41,4 +41,8 @@ _the "make it work properly" phase_
 - Persistence
 - rusticctl (management CLI)
 - Community management (setup mailing list, contributor guidelines, docs, etc)
-- Release 0.1! :rocket: 
+- Release 0.1! :rocket:
+
+### Post initial development
+
+- Clustering
