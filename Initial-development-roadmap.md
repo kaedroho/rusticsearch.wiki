@@ -46,3 +46,4 @@ _the "make it work properly" phase_
 ### Post initial development
 
 - Clustering
+- Monitoring (logging/statistics/alerts)
