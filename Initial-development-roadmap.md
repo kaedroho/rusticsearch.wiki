@@ -4,7 +4,7 @@ _the "just get it working" phase_
 
 Write something that passes all the search tests for Wagtail CMS, as quickly as possible
 
-- Initial project setup
+- Initial project setup (DONE)
 - Mappings (DONE)
 - "simple" and "edgengram" analyzers (DONE)
 - Simple flat, in-memory document index (not inverted) (DONE)
@@ -39,7 +39,7 @@ _the "make it work properly" phase_
 - Snowball integration
 - Advanced scoring functions
 - Persistence
-- rusticctl (management CLI)
+- management CLI (``rusticctl``)
 - Community management (setup mailing list, contributor guidelines, docs, etc)
 - Release 0.1! :rocket:
 
