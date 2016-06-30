@@ -45,6 +45,10 @@ _the "make it work properly" phase_
 
 ### Post initial development
 
+Things I'd like to get done but are too big for the initial development phase.
+
+- Aggregations
+- Scripts
 - Authentication and access control
 - Clustering
 - Monitoring (logging/statistics/alerts)
