@@ -45,5 +45,6 @@ _the "make it work properly" phase_
 
 ### Post initial development
 
+- Authentication and access control
 - Clustering
 - Monitoring (logging/statistics/alerts)
