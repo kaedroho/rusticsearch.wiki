@@ -38,6 +38,7 @@ _the "make it work properly" phase_
 - Nested fields
 - Snowball integration
 - Advanced scoring functions
+- Range queries
 - Phrase queries
 - Persistence
 - management CLI (``rusticctl``)
