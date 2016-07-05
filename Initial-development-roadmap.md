@@ -6,9 +6,11 @@ Write something that passes all the search tests for Wagtail CMS, as quickly as 
 
 - Initial project setup (DONE)
 - Mappings (DONE)
+- Basic data types (string, number, boolean) (DONE)
 - "simple" and "edgengram" analyzers (DONE)
 - Simple flat, in-memory document index (not inverted) (DONE)
-- Simple ranked retrieval (DONE)
+- Simple, ranked retrieval (DONE)
+- Prefix queries (DONE)
 - Create/Delete index API (DONE)
 - Search/Count API (DONE)
 - Put/Get/Delete document API (DONE)
@@ -26,13 +28,13 @@ Tidying up the code written in phase 1. Adding tests. Starting some of the groun
 - Term/Token data structures (DONE)
 - Multi-value fields (DONE)
 - Rationalise query types (DONE)
-- Multiple backend support
+- Multiple backend support (almost done)
 
 ### Phase 3 (ETA Autumn 2016)
 
 _the "make it work properly" phase_
 
-- Search on inverted index
+- Search on inverted index (almost done)
 - Configurable analyzers
 - Date fields
 - Nested fields
@@ -42,7 +44,7 @@ _the "make it work properly" phase_
 - Phrase queries
 - Persistence
 - management CLI (``rusticctl``)
-- Community management (setup mailing list, contributor guidelines, docs, etc)
+- Community stuff (setup mailing list, contributor guidelines, docs, etc)
 - Release 0.1! :rocket:
 
 ### Post initial development
