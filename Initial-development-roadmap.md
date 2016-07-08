@@ -40,7 +40,7 @@ _the "make it work properly" phase_
 - Date fields
 - Nested fields
 - Snowball integration
-- Advanced scoring
+- Better scoring
 - "function" scoring
 - Range queries
 - Phrase queries
