@@ -37,7 +37,7 @@ _the "make it work properly" phase_
 - Search on inverted index (DONE)
 - Search query optimisations and benchmarking
 - Configurable analyzers
-- Date fields
+- Date fields (DONE)
 - Nested fields
 - Snowball integration
 - Better scoring
