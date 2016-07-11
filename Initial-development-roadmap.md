@@ -36,7 +36,7 @@ _the "make it work properly" phase_
 
 - Search on inverted index (DONE)
 - Search query optimisations and benchmarking
-- Configurable analyzers
+- Configurable analyzers (in progress)
 - Date fields (DONE)
 - Nested fields
 - Snowball integration
@@ -44,7 +44,7 @@ _the "make it work properly" phase_
 - "function" scoring
 - Range queries
 - Phrase queries
-- Persistence
+- Persistence (in progress)
 - management CLI (``rusticctl``)
 - Community stuff (setup mailing list, contributor guidelines, docs, etc)
 - Release 0.1! :rocket:
