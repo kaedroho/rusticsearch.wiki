@@ -45,8 +45,8 @@ _the "make it work properly" phase_
 - Range queries
 - Phrase queries
 - Persistence (in progress)
-- management CLI (``rusticctl``)
-- setup mailing list, contributor guidelines, docs, etc
+- Management CLI (``rusticctl``)
+- Pre-launch stuff (setup mailing list, contributor guidelines, docs, etc)
 - Release 0.1! :rocket:
 
 ### Post initial development
