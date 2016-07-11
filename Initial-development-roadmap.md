@@ -1,8 +1,8 @@
 ### Phase 1 (completed!)
 
-_the "just get it working" phase_
+_the "get it working" phase_
 
-Write something that passes all the search tests for Wagtail CMS, as quickly as possible
+Write something that passes all the search tests for Wagtail CMS
 
 - Initial project setup (DONE)
 - Mappings (DONE)
