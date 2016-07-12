@@ -38,6 +38,7 @@ _the "make it work properly" phase_
 - Search query optimisations and benchmarking
 - Configurable analyzers (in progress)
 - Date fields (DONE)
+- "terms" query
 - Nested fields
 - Snowball integration
 - Better scoring
