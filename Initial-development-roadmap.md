@@ -44,6 +44,7 @@ _the "make it work properly" phase_
 - "function" scoring
 - Range queries
 - Phrase queries
+- "missing" query
 - Persistence (in progress)
 - Management CLI (``rusticctl``)
 - Pre-launch stuff (setup mailing list, contributor guidelines, docs, etc)
