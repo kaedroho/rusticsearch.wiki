@@ -55,6 +55,7 @@ _the "make it work properly" phase_
 
 Things I'd like to get done but are too big for the initial development phase.
 
+- Geospatial search
 - Aggregations
 - Scripts
 - Percolators
