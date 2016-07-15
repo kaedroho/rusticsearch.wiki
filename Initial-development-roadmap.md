@@ -34,8 +34,7 @@ Tidying up the code written in phase 1. Adding tests. Starting some of the groun
 
 _the "make it work properly" phase_
 
-- Search on inverted index (DONE)
-- Search query optimisations and benchmarking
+- Search on inverted index (in progress; working on master but requires optimistaion)
 - Configurable analyzers (in progress)
 - Date fields (DONE)
 - "terms" query (in progress)
