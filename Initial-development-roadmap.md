@@ -34,13 +34,13 @@ Tidying up the code written in phase 1. Adding tests. Starting some of the groun
 
 _the "make it work properly" phase_
 
-- Search on inverted index (in progress; working on master but requires optimistaion)
+- Search on inverted index (almost done)
 - Configurable analyzers (in progress)
 - Date fields (DONE)
 - "terms" query (in progress)
 - Nested fields
 - Snowball integration
-- Better scoring
+- Probablistic retrieval
 - "function" scoring
 - Range queries
 - Phrase queries
@@ -55,6 +55,7 @@ _the "make it work properly" phase_
 Things I'd like to get done but are too big for the initial development phase.
 
 - Geospatial search
+- "more like this" queries
 - Aggregations
 - Scripts
 - Percolators
