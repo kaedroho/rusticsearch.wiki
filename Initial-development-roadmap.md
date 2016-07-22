@@ -38,14 +38,14 @@ _the "make it work properly" phase_
 - Configurable analyzers (in progress)
 - Date fields (DONE)
 - "terms" query (in progress)
-- Nested fields
-- Snowball integration
+- Persistence (in progress)
 - Probablistic retrieval
+- "missing" query
+- Nested fields
+- Snowball stemmer integration
 - "function" scoring
 - Range queries
 - Phrase queries
-- "missing" query
-- Persistence (in progress)
 - Management CLI (``rusticctl``)
 - Pre-launch stuff (setup mailing list, contributor guidelines, docs, etc)
 - Release 0.1! :rocket:
