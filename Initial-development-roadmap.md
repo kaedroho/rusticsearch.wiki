@@ -37,7 +37,7 @@ _the "make it work properly" phase_
 - Search on inverted index (DONE)
 - Configurable analyzers (in progress)
 - Date fields (DONE)
-- "terms" query (in progress)
+- "terms" query (DONE)
 - Persistence (in progress)
 - Probablistic retrieval
 - "missing" query
