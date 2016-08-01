@@ -39,7 +39,7 @@ _the "make it work properly" phase_
 - Date fields (DONE)
 - "terms" query (DONE)
 - Persistence (in progress)
-- Probablistic retrieval
+- Probablistic retrieval (DONE)
 - "missing" query
 - Nested fields
 - Snowball stemmer integration
