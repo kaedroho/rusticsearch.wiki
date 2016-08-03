@@ -43,7 +43,7 @@ _the "make it work properly" phase_
 - "missing" query
 - Nested fields
 - Snowball stemmer integration
-- "function" scoring
+- Function scoring
 - Range queries
 - Phrase queries
 - Management CLI (``rusticctl``)
@@ -58,7 +58,7 @@ Things I'd like to get done but are too big for the initial development phase.
 - Geospatial search
 - "more like this" queries
 - Aggregations
-- Scripts
+- Script scoring
 - Percolators
 - Authentication and access control
 - Clustering
