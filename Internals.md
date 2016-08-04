@@ -11,7 +11,7 @@ tokens are then stored in an inverted index.
 Stored fields have their values stored in a column-based store.
 
 The documents in the index will be divided into blocks of up to 65536 documents.
-Blocks are immutable but they can be merged.
+Blocks are immutable but they can be merged into new blocks.
 
 ## How rusticsearch executes queries
 
@@ -19,7 +19,7 @@ Rusticsearch runs queries in three phases: "boolean retrieval", "scoring" and
 "collection and presentation".
 
 The index is partitioned into blocks of up to 65536 blocks. If multiple blocks
-exist in the index, the "boolean retrieval" and "scoring" phases are ran
+exist in the index, the "boolean retrieval" and "scoring" phases are done
 individually for each block.
 
 ### The "boolean retrieval" phase
@@ -35,10 +35,13 @@ combine the postings lists.
 For example, to perform the following query "hello AND (world OR everyone)" the
 following actions will be performed:
 
- - The postings list for "world" and "everyone" is loaded
+ - The postings lists for "world" and "everyone" are loaded
  - A bitwise OR operation is performed across the two postings lists, combining them into one
- - The postings list for "hello" will be loaded
+ - The postings list for "hello" is be loaded
  - A bitwise AND operation is performed across the combined "world everyone" and the "hello" postings lists combining them into one
+
+That postings list is then combined with an internal "deleted docs" list using
+and AND NOT bitwise operation to remove any deleted rows from the results.
 
 All of the doc ids in the final postings list are then passed to the "scoring" phase.
 
