@@ -156,7 +156,7 @@ For example, say we have 4 documents, of which only two have values:
 
  This will be encoded as the following two physical columns:
 
-    is_present = 0101b
+    is_present = [0, 1, 0, 1]
     values = [123, 321]
 
 #### multi-value i64
@@ -173,9 +173,9 @@ Let's take the above example, but add an extra value to the second key:
 
 This will be encoded as the following three physical columns:
 
-    is_present = 0101b
+    is_present = [0, 1, 0, 1]
     values = [123, 100, 321]
-    new_doc = 101b
+    new_doc = [1, 0, 1]
 
 ### Dictionaries
 
