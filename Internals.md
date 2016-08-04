@@ -134,12 +134,29 @@ it doesn't exist
 The postings lists and stored fields are stored in the column store. Each column is
 divided into blocks of up to 65536 documents.
 
-TODO think about column types
+It provides the following methods:
 
-Each column can be one of the following types
- - bit
- - i64
- - multi-value i64
+*Note:* block_id is a u32 encoded in big-endian format
+
+#### block_get(column, block_id) -> block
+
+Calls get('b/{column}/{block_id}'), loading the block into memory
+
+#### block_put(column, block_id, block)
+
+Calls put('b/{column}/{block_id}'), storing a new block. This should not be used
+if the block already exists.
+
+#### block_delete(column, block_id)
+
+Calls delete('b/{column}/{block_id}'), removing a block. This is only used by the
+compaction system.
+
+#### Column types
+
+The following column types are supported:
+
+TODO think about this some more
 
 #### bit
 
