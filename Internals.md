@@ -8,11 +8,10 @@ A rusticsearch index is divided up into fields, a field can either be "indexed",
 Indexed fields are divided up into a set of byte-strings called tokens. These
 tokens are then stored in an inverted index.
 
-Stored fields have their values stored in a column-based store, they can be
-retrieved during the scoring or presentation phases.
+Stored fields have their values stored in a column-based store.
 
 The documents in the index will be divided into blocks of up to 65536 documents.
-Blocks are immutable but smaller blocks can be merged together.
+Blocks are immutable but they can be merged.
 
 ## How rusticsearch executes queries
 
