@@ -199,13 +199,7 @@ of what is the current version of the document.
 
 All keys in the primary key index are prefixed with 'k'
 
-### Database
-
-The database is implemented on top of all of these things.
-
-TODO
-
-## How rusticsearch changes data
+## How rusticsearch modifies the indexed data
 
 Rusticsearch always reindexes a new copy of the entire document whenever it
 changes.
