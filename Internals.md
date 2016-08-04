@@ -139,7 +139,6 @@ Each column can be one of the following types
  - i64
  - multi-value i64
 
-
 #### bit
 
 Bit columns are stored as a roaring bitmap block encoded and stored in a single
@@ -160,7 +159,6 @@ For example, say we have 4 documents, of which only two have values:
     is_present = 0101b
     values = [123, 321]
 
-
 #### multi-value i64
 
 This extends the sparse i64 column type by allowing multiple values to be
@@ -177,7 +175,7 @@ This will be encoded as the following three physical columns:
 
     is_present = 0101b
     values = [123, 100, 321]
-    new_doc = 101
+    new_doc = 101b
 
 ### Dictionaries
 
