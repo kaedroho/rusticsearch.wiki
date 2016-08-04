@@ -175,9 +175,9 @@ Let's take the above example, but add an extra value to the second key:
 
 This will be encoded as the following three physical columns:
 
-   is_present = 0101b
-   values = [123, 100, 321]
-   new_doc = 101
+    is_present = 0101b
+    values = [123, 100, 321]
+    new_doc = 101
 
 ### Dictionaries
 
