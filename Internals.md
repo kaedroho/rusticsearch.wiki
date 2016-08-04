@@ -1,4 +1,4 @@
-**NOTE:** Nothing inside this document has been implemented yet, please read it as a work in progress technical specification
+**NOTE:** Nothing inside this document has been implemented yet, please read it as a work in progress technical specification. Also note that this document is currently being written and the final product may be very different
 
 ## Overview
 
