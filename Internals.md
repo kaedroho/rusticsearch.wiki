@@ -129,9 +129,8 @@ it doesn't exist
 
 ### Column store
 
-A column store is implemented on top of the key-value store. Each column is
-divided into blocks of up to 65536 documents. Blocks are difficult to append to
-so it is typical to always write changes to a new block and merge them later.
+The postings lists and stored fields are stored in the column store. Each column is
+divided into blocks of up to 65536 documents.
 
 TODO think about column types
 
@@ -141,25 +140,44 @@ Each column can be one of the following types
  - multi-value i64
 
 
-#### bit columns
+#### bit
 
-These are represented as a roaring bitmap block. All bit columns have a maximum
-size of 65536 bits
+Bit columns are stored as a roaring bitmap block encoded and stored in a single
+key. They are used for postings lists and field-presence lists. These columns
+are used by the "boolean retrieval" query phase.
 
-#### i64
+#### sparse i64
 
-A sparse array of i64s. Each i64 column has a "presence" bitset with one bit for
-each document. If the document has a value for the column, its bit in the "presence"
-bitset will be 1. All values for the field in the block are then compacted together.
+A sparse array of i64s. These columns have two underlying keys a "bit" column to
+tell which documents have the field and a compacted list of i64s.
+
+For example, say we have 4 documents, of which only two have values:
+
+    docs = [None, 123, None, 321]
+
+ This will be encoded as the following two physical columns:
+
+    is_present = 0101b
+    values = [123, 321]
+
 
 #### multi-value i64
 
-This extends the i64 column type by adding a new bitset "new doc". For every value
-there is a bit in the "new doc" bitset. If this bit is 1 then the value is in the
-next document, if it is 0 then the value is in the same document as the previous
-value.
+This extends the sparse i64 column type by allowing multiple values to be
+inserted for a single column. This is implemented by adding an additional
+physical bit column, with a bit for each value, that tells us whether a
+particular value is at the beginning of a new document (1) or part of the
+previous one (0).
 
-TODO: new doc bitset can be larger that 65536
+Let's take the above example, but add an extra value to the second key:
+
+    docs = [None, [123, 100], None, [321]]
+
+This will be encoded as the following three physical columns:
+
+   is_present = 0101b
+   values = [123, 100, 321]
+   new_doc = 101
 
 ### Dictionaries
 
