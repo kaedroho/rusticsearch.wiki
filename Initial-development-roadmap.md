@@ -28,7 +28,7 @@ Tidying up the code written in phase 1. Adding tests. Starting some of the groun
 - Term/Token data structures (DONE)
 - Multi-value fields (DONE)
 - Rationalise query types (DONE)
-- Multiple backend support (almost done)
+- Multiple backend support (DONE)
 
 ### Phase 3 (ETA Autumn 2016)
 
