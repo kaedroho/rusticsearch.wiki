@@ -40,7 +40,7 @@ _the "make it work properly" phase_
 - "terms" query (DONE)
 - Persistence (in progress)
 - Probablistic retrieval (DONE)
-- "missing" query
+- "exists" and "missing" queries
 - Nested fields (in progress)
 - Snowball stemmer integration
 - Function scoring
