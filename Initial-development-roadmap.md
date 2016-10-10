@@ -54,6 +54,7 @@ _the "make it work properly" phase_
 
 Things I'd like to get done but are too big for the initial development phase.
 
+- Plugins
 - Highlighting
 - Geospatial search
 - "more like this" queries
