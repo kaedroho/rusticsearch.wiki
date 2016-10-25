@@ -17,7 +17,7 @@ Write something that passes all the search tests for Wagtail CMS
 - Put mapping API (DONE)
 - Bulk insert API (DONE)
 
-### Phase 2 (ETA early july 2016)
+### Phase 2 (completed!)
 
 _the "tidy it up" phase_
 
