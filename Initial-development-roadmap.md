@@ -30,7 +30,7 @@ Tidying up the code written in phase 1. Adding tests. Starting some of the groun
 - Rationalise query types (DONE)
 - Multiple backend support (DONE)
 
-### Phase 3 (ETA Early 2017)
+### Phase 3 (ETA early 2017)
 
 _the "make it work properly" phase_
 
