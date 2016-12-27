@@ -47,6 +47,7 @@ _the "make it work properly" phase_
 - Range queries
 - Phrase queries
 - Management CLI (``rusticctl``)
+- Server configuration
 - Pre-launch stuff (setup mailing list, contributor guidelines, docs, etc)
 - Release 0.1! :rocket:
 
