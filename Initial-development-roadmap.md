@@ -35,7 +35,7 @@ Tidying up the code written in phase 1. Adding tests. Starting some of the groun
 _the "make it work properly" phase_
 
 - Search on inverted index (DONE)
-- Configurable analyzers (in progress)
+- Configurable analyzers (DONE)
 - Date fields (DONE)
 - "terms" query (DONE)
 - Persistence (in progress)
