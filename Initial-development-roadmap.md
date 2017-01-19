@@ -40,6 +40,13 @@ _the "make it work properly" phase_
 - "terms" query (DONE)
 - Persistence (in progress)
 - Probablistic retrieval (DONE)
+- Server configuration
+- Release 0.1! :rocket:
+
+### Post initial development
+
+Things I'd like to get done eventually, but are too big for the initial development phase.
+
 - "exists" and "missing" queries (in progress)
 - Nested fields (in progress)
 - Snowball stemmer integration
@@ -47,14 +54,6 @@ _the "make it work properly" phase_
 - Range queries
 - Phrase queries
 - Management CLI (``rusticctl``)
-- Server configuration
-- Pre-launch stuff (setup mailing list, contributor guidelines, docs, etc)
-- Release 0.1! :rocket:
-
-### Post initial development
-
-Things I'd like to get done but are too big for the initial development phase.
-
 - Plugins
 - Highlighting
 - Geospatial search
