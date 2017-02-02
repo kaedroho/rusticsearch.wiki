@@ -1,7 +1,7 @@
 We aim to support as much of Elasticsearch's query DSL as possible. But due to limited resources, we will focus mainly on the most well used queries initially.
 
-[x] match_all
-  [x] boost
+- [x] match_all
+  - [x] boost
 
 ## Full text queries
 
