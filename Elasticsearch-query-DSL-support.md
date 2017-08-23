@@ -59,7 +59,7 @@ We aim to support as much of Elasticsearch's query DSL as possible. But due to l
 
 ## Compound queries
 
-- [ ] constant_score
+- [x] constant_score
 - [ ] bool
 - [ ] dis_max
 - [ ] function_score
